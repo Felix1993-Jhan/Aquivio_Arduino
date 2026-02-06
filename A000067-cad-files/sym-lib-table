@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "MEGA2560_Rev3e-eagle-import")(type "KiCad")(uri "${KIPRJMOD}/MEGA2560_Rev3e-eagle-import.kicad_sym")(options "")(descr ""))
+)

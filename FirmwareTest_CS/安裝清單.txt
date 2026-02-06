@@ -1,0 +1,148 @@
+================================================================================
+Arduino Mega2560 開發環境 - 安裝清單
+================================================================================
+
+📋 必要軟體清單
+--------------------------------------------------------------------------------
+1. Cursor (程式碼編輯器)
+   - 用途：編輯 Arduino 程式碼
+   - 大小：~300MB
+   - 下載：https://cursor.sh/
+   - 狀態：✅ 已安裝（你正在使用）
+
+2. Arduino CLI (命令列工具)
+   - 用途：編譯和上傳程式到 Arduino
+   - 大小：36MB
+   - 版本：最新版
+   - 安裝位置：專案資料夾內
+   - 狀態：✅ 已安裝
+
+3. Arduino AVR 核心
+   - 用途：支援 Arduino Mega2560 開發板
+   - 大小：~15MB
+   - 版本：1.8.6
+   - 狀態：✅ 已安裝
+
+4. Arduino 函式庫
+   - TimerOne (1.1.1) - 定時器中斷
+   - DallasTemperature (4.0.5) - 溫度感測器
+   - OneWire (2.3.8) - 單線通訊
+   - 狀態：✅ 已安裝
+
+5. PuTTY (序列埠監控工具)
+   - 用途：與 Arduino 通訊，接收和傳送資料
+   - 大小：1.7MB
+   - 安裝位置：專案資料夾內
+   - 狀態：✅ 已安裝
+
+
+================================================================================
+🔧 安裝步驟摘要
+================================================================================
+
+步驟 1：下載 Arduino CLI
+   指令：powershell -Command "Invoke-WebRequest -Uri 'https://downloads.arduino.cc/arduino-cli/arduino-cli_latest_Windows_64bit.zip' -OutFile 'arduino-cli.zip'"
+   解壓：powershell -Command "Expand-Archive -Path 'arduino-cli.zip' -DestinationPath '.' -Force"
+
+步驟 2：初始化 Arduino CLI
+   指令：./arduino-cli.exe config init
+   指令：./arduino-cli.exe core update-index
+   指令：./arduino-cli.exe core install arduino:avr
+
+步驟 3：安裝函式庫
+   指令：./arduino-cli.exe lib install TimerOne
+   指令：./arduino-cli.exe lib install DallasTemperature
+   指令：./arduino-cli.exe lib install OneWire
+
+步驟 4：下載 PuTTY
+   指令：powershell -Command "Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe' -OutFile 'putty.exe'"
+
+
+================================================================================
+📦 一鍵安裝
+================================================================================
+
+執行以下腳本自動完成所有安裝：
+   .\install-all.bat
+
+或查看詳細安裝說明：
+   安裝指南.md
+
+
+================================================================================
+✅ 驗證安裝
+================================================================================
+
+執行以下指令檢查安裝是否成功：
+
+1. 檢查 Arduino CLI 版本
+   ./arduino-cli.exe version
+
+2. 檢查已安裝的核心
+   ./arduino-cli.exe core list
+   應該看到：arduino:avr
+
+3. 檢查已安裝的函式庫
+   ./arduino-cli.exe lib list
+   應該看到：TimerOne, DallasTemperature, OneWire
+
+4. 檢查 PuTTY
+   ls putty.exe
+   應該看到檔案存在
+
+
+================================================================================
+📁 安裝後的檔案
+================================================================================
+
+專案資料夾應包含：
+  ✅ arduino-cli.exe (36MB)
+  ✅ putty.exe (1.7MB)
+  ✅ FirmwareTest_CS.ino
+  ✅ all-arduino.bat
+  ✅ putty-serial.bat
+  ✅ 其他腳本檔案
+
+
+================================================================================
+🚀 安裝完成後的使用
+================================================================================
+
+1. 檢查 Arduino 連接
+   .\check-port-arduino.bat
+
+2. 編譯並上傳程式
+   .\all-arduino.bat
+
+3. 開啟序列埠監控
+   .\putty-serial.bat
+
+
+================================================================================
+💾 儲存位置
+================================================================================
+
+Arduino CLI 配置檔案：
+  C:\Users\你的用戶名\AppData\Local\Arduino15\arduino-cli.yaml
+
+Arduino 函式庫：
+  C:\Users\你的用戶名\Documents\Arduino\libraries\
+    ├── TimerOne/
+    ├── DallasTemperature/
+    └── OneWire/
+
+Arduino AVR 核心：
+  C:\Users\你的用戶名\AppData\Local\Arduino15\packages\arduino\hardware\avr\
+
+
+================================================================================
+📞 需要幫助？
+================================================================================
+
+查看以下文件：
+  - README.md - 快速開始
+  - 使用說明.md - 詳細使用指南
+  - 安裝指南.md - 完整安裝說明
+
+
+================================================================================

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Bash(dir \"C:\\\\Users\\\\AQUIVIO\\\\Desktop\\\\Arduino Mega2560_R3\" /b)",
+      "Bash(./arduino-cli.exe compile:*)"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./arduino-cli.exe lib install:*)",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri ''https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe'' -OutFile ''putty.exe''\")",
+      "Bash(./arduino-cli.exe compile:*)"
+    ]
+  }
+}
